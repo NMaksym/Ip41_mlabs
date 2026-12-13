@@ -71,7 +71,7 @@ let secret = Math.floor(Math.random() * 20) + 1;
 let guess = 0;
 
 while (guess !== secret) {
-    let input = prompt("Вгадайте число від 1 до 20:");
+    let input = prompt("(" + secret + ") Вгадайте число від 1 до 20:");
     if (input === null) break;
 
     guess = Number(input);
